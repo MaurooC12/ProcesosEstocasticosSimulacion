@@ -1,4 +1,4 @@
-# Simulación de la carga de un servidor web: proceso de difusión y Monte Carlo
+# Simulación de la carga de un servidor web: Proceso de difusión y Monte Carlo
 
 Proyecto final de **Procesos Estocásticos**.
 Autores: Isabela Chica Becerra y Andrés Mauricio Cepeda Villanueva.

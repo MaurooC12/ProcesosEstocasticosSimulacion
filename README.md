@@ -3,7 +3,7 @@
 Proyecto final de **Procesos Estocásticos**.
 Autores: Isabela Chica Becerra y Andrés Mauricio Cepeda Villanueva.
 
-Video: ENLACE-DEL-VIDEO
+Video: [VIDEO EJECUCIÓN](https://udistritaleduco-my.sharepoint.com/:v:/g/personal/ichicab_udistrital_edu_co/IQAXg2TEzUqxRKpVfbV6XZStAQQ2rKyRKHpEfvcebNjcVGs?e=mYlA8H&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ## Problema
 

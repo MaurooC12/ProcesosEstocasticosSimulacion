@@ -1,4 +1,4 @@
-# Simulación de la carga de un servidor web: proceso de difusión y Monte Carlo
+# Simulación de la carga de un servidor web: Proceso de difusión y MonteCarlo
 
 Proyecto final de Procesos Estocásticos. Se decide cuántas réplicas necesita el portal de
 inscripciones durante los 10 minutos posteriores a la apertura de matrículas para que la

@@ -1,4 +1,4 @@
-# Simulación de la carga de un servidor web: Proceso de difusión y Monte Carlo
+# Simulación de la carga de un servidor web: Proceso de difusión y MonteCarlo
 
 Proyecto final de **Procesos Estocásticos**.
 Autores: Isabela Chica Becerra y Andrés Mauricio Cepeda Villanueva.
@@ -19,7 +19,7 @@ se sature en algún momento sea menor del 5 %.
 - Simulación con Euler–Maruyama, Δt = 0,1 s (6000 pasos por trayectoria).
 - Cada réplica procesa 10 peticiones/s y se satura por encima del 80 % de uso:
   con c réplicas hay saturación cuando λ(t) > 8c.
-- Decisión por Monte Carlo (N = 1000 trayectorias) con intervalos del 95 %
+- Decisión por MonteCarlo (N = 1000 trayectorias) con intervalos del 95 %
   (Wilson para la probabilidad; x̄ ± 1,96·s/√N para las demás métricas).
 
 ## Estructura del repositorio
